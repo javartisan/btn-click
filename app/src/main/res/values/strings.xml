@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Auto Clicker</string>
+    <string name="x_hint">X 坐标</string>
+    <string name="y_hint">Y 坐标</string>
+    <string name="interval_hint">间隔(毫秒)</string>
+    <string name="start"> 开始 </string>
+    <string name="stop">停止</string>
+</resources>
